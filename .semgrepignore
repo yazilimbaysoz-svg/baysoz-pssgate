@@ -1,0 +1,8 @@
+# Baysöz Labs <baysozlabs@proton.me>
+# Intentionally insecure fixture used for CLI demonstration (scanned by baysoz-pssgate, not deployed)
+examples/bad-pod.yaml
+.venv/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/

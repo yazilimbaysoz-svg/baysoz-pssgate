@@ -1,0 +1,6 @@
+# Baysöz Labs <baysozlabs@proton.me>
+ignore:
+  - rule_id: PSS006
+    resource_kind: Pod
+    resource_name: debug
+    reason: "Accepted hostPort for local debug pod under SEC-123"

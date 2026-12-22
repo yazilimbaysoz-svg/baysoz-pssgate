@@ -1,0 +1,14 @@
+# Baysöz Labs <baysozlabs@proton.me>
+apiVersion: v1
+kind: Pod
+metadata:
+  name: debug
+  namespace: default
+spec:
+  hostNetwork: true
+  containers:
+    - name: app
+      image: ghcr.io/example/app:1.0.0
+      ports:
+        - containerPort: 8080
+          hostPort: 8080
